@@ -18,7 +18,7 @@ output of the tool.
 ## Run it
 
 Easiest — install from PyPI with [pipx](https://pipx.pypa.io), no clone needed.
-Needs **Python 3.10+** and a **system FFmpeg**:
+Needs **Python 3.11+** and a **system FFmpeg**:
 
 ```bash
 brew install ffmpeg                   # macOS; Linux: sudo apt install ffmpeg
@@ -37,7 +37,7 @@ installs everything; on a Mac with Homebrew it installs Python for you too:
 
 <details><summary>Manual / Windows</summary>
 
-Needs **Python 3.10+** (3.12 recommended — widest wheel coverage):
+Needs **Python 3.11+** (3.12 recommended — widest wheel coverage):
 
 ```bash
 python3 -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate

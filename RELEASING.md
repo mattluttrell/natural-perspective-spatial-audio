@@ -81,7 +81,8 @@ for the quick version or without the flag for the full 15–20 minute check.
 
 ## Notes
 
-- **Supported Python: 3.10+.** The `[full]` extra pulls PyTorch + `torchcodec`
+- **Supported Python: 3.11+.** yt-dlp dropped Python 3.10 on 2026-10-26, so a
+  3.10 install is stuck on a yt-dlp that YouTube has since broken. The `[full]` extra pulls PyTorch + `torchcodec`
   (its audio I/O links the system FFmpeg the user installs), so a `[full]`
   install works on current Pythons including 3.13/3.14.
 - FFmpeg is a **system** dependency (`brew install ffmpeg` / `apt install

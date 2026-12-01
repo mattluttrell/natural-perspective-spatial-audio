@@ -1,6 +1,13 @@
 # Changelog
 
-## v0.3.0 — unreleased
+## v0.2.1 — 2026-12-01
+
+- **Python 3.11 or newer is now required.** yt-dlp stopped supporting Python
+  3.10 on 2026-10-26, so an install on 3.10 was held at an older yt-dlp that
+  YouTube has since broken: URLs failed with "n challenge solving failed" and
+  the built-in yt-dlp updater had nothing newer to install. Local files were
+  not affected. If you are on 3.10, reinstall with a newer Python, e.g.
+  `pipx install --python python3.12 'natural-perspective-spatial-audio[full]'`.
 
 ## v0.2.0 — 2026-09-10
 
