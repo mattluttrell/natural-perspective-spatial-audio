@@ -1,5 +1,7 @@
 # Changelog
 
+## v0.3.0 — unreleased
+
 ## v0.2.1 — 2026-12-01
 
 - **Python 3.11 or newer is now required.** yt-dlp stopped supporting Python
